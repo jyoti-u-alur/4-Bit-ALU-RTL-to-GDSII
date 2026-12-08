@@ -18,3 +18,22 @@ The 4-bit ALU executes 8 operations controlled by a 3-bit `op` selector and gene
 * **RTL Design & Simulation:** Verilog HDL, Cadence SimVision (`alu.v`, `tb_alu.v`)
 * **Logic Synthesis:** Cadence Genus (90nm technology library, 71 synthesized cells)
 * **Physical Design & Sign-Off:** Cadence Innovus (Floorplanning, Placement, Routing, and GDSII generation with **0 DRC violations**)
+
+## Synthesis & Sign-Off Summary (90nm Library)
+* **Total Cell Count:** 71 standard cells
+* **Total Cell Area:** 314.87 µm²
+* **Total Power Dissipation:** 23.92 µW (Leakage: 1.20 µW | Dynamic: 22.72 µW)
+* **DRC Verification:** 0 Violations
+
+## Simulation, Synthesis & Physical Design Results
+
+### Functional Simulation (Cadence SimVision)
+![Simulation Waveform](waveform.png)
+
+### Logic Synthesis Schematic (Cadence Genus)
+![Synthesis Schematic](synthesis.png)
+
+### Physical Design Layout, GDSII & DRC Sign-Off (Cadence Innovus)
+![Physical Design Layout](layout.png)
+![GDSII Layout File](gds_file.png)
+![DRC Verification](drc_check.png)
